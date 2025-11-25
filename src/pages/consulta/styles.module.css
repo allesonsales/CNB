@@ -1,0 +1,116 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 0 3rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20rem;
+  width: 100%;
+  font-size: 2rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--laranja);
+  transition: ease-in-out 0.2s;
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+}
+
+.nav a:hover {
+  transform: scale(1.1);
+}
+
+.nav span {
+  font-size: 2.5rem;
+}
+
+.nav img {
+  width: 100px;
+}
+
+.registro {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: var(--azul);
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.registro img {
+  width: 150px;
+}
+
+.statusBike {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.dadosBike {
+  display: flex;
+  flex-direction: column;
+  color: var(--azul);
+}
+
+.dadosBike b {
+  font-weight: 500;
+}
+
+.dadosBike span {
+  display: flex;
+  gap: 1rem;
+}
+
+.emoji {
+  font-size: 8rem;
+}
+
+.autenticada {
+  color: rgb(121, 191, 16);
+}
+
+.roubada {
+  color: rgb(206, 10, 10);
+}
+
+.naoEncontradoContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: var(--azul);
+  padding: 0 3rem;
+}
+
+.naoEncontradoContainer button {
+  background-color: var(--laranja);
+  margin-top: 1rem;
+}
+
+.emojiAnimado {
+  animation: aumentar 1s infinite alternate ease-in-out;
+  color: var(--laranja);
+}
+
+@keyframes aumentar {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+@media (orientation: portrait) {
+  .nav {
+    padding: 0;
+  }
+}

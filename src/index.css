@@ -1,0 +1,12 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+
+  --laranja: #f5701d;
+  --azul: #344c78;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
