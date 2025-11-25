@@ -21,7 +21,7 @@ function Consulta() {
       <main>
         <nav className={styles.nav}>
           <Link to={`/`}>
-            <span className="material-symbols-outlined">arrow_circle_left</span>
+            <i className="fa-solid fa-circle-left"></i>
           </Link>
           <img src="/cnb.png" alt="" />
         </nav>
@@ -33,15 +33,13 @@ function Consulta() {
             </div>
 
             <div className={styles.statusBike}>
-              <span
-                className={`material-symbols-outlined ${styles.emoji} ${
-                  tipo === "autenticada" ? styles.autenticada : styles.roubada
+              <i
+                className={` ${styles.emoji} ${
+                  tipo === "autenticada"
+                    ? `fa-regular fa-face-laugh-beam ${styles.autenticada}`
+                    : `fa-solid fa-triangle-exclamation ${styles.roubada} `
                 }`}
-              >
-                {tipo === "autenticada"
-                  ? `sentiment_excited`
-                  : `e911_emergency`}
-              </span>
+              ></i>
 
               <div className={styles.dadosBike}>
                 <span>
@@ -91,7 +89,9 @@ function Consulta() {
           </>
         )}
         <div className={styleHome.bottomContainer}>
-          <button>Nova consulta</button>
+          <button>
+            <Link to={"/"}>Nova consulta</Link>
+          </button>
           <a href="#">Criar uma conta no CNB</a>
         </div>
       </main>

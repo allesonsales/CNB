@@ -40,9 +40,7 @@ function Home() {
         />
         <form>
           {loading && (
-            <span className={`material-symbols-outlined ${styles.spinner}`}>
-              progress_activity
-            </span>
+            <i className={`fa-solid fa-spinner ${styles.spinner}`}></i>
           )}
           <div className={styles.inputContainer}>
             <label htmlFor="registro">Número de registro da bicicleta:</label>
